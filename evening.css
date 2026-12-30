@@ -1,0 +1,38 @@
+[hidden]{display:none!important}
+#evening,#quiz{position:fixed;inset:0;z-index:50;background:#071e21;display:flex;align-items:center;isolation:isolate}
+.hero,#evening:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:68% center}
+#evening:after{content:"";z-index:-1;background:linear-gradient(90deg,#03191dd9,transparent 65%)}
+.copy{margin-left:7vw;text-shadow:0 2px 12px #04171a}
+.season{color:#ffd593;font:600 clamp(11px,1vw,16px) Arial;letter-spacing:.24em;text-transform:uppercase}
+.copy h1{font:normal min(7.5vw,14vh) / 1 Georgia;margin:.26em 0 .58em;letter-spacing:-.045em;color:#fff4d8}
+.copy i{color:#ffcf80;font-size:.86em}
+.copy p{font-size:clamp(18px,1.8vw,30px);margin:0 0 .7em}
+.roles{display:flex;gap:1vw}
+#evening button,#quiz button{border:1px solid #deb778;box-shadow:0 3px 14px #0004;background:#0a2528eb;border-radius:50px;color:#ffe9bb;display:flex;align-items:center;gap:.6em;transition:.18s}
+#evening .roles button{padding:5px 1.15em 5px 5px;font-size:clamp(16px,1.45vw,26px)}
+#evening button:is(:hover,:focus-visible),#quiz button:hover{background:#ffdb97;color:#162727;transform:translateY(-2px)}
+.roles span{width:clamp(45px,4.6vw,80px);aspect-ratio:1;border-radius:50%;background:#dfb478 url(boy.webp) 4% 5% / 530% auto no-repeat}
+.roles [data-role=girl] span{background-image:url(girl.webp)}
+#radio{position:absolute;top:3%;right:3%}
+#radio em{font:14px Arial}
+#quiz{display:grid;grid-template-rows:auto minmax(0,1fr);grid-template-columns:100%;align-items:stretch}
+.strip{display:flex;justify-content:space-between;padding:8px 3%}
+#quiz button{font:14px Arial;padding:9px 13px}
+#questions{border:none;width:100%;height:100%;background:#fffcf3}
+@media(max-aspect-ratio:1/1){
+#evening{align-items:flex-end}
+.hero{height:74%;object-position:78% top}
+#evening:after{background:linear-gradient(0deg,#061e21 27%,#061e21bf 45%,transparent 69%)}
+.copy{margin:0 auto max(6vh,24px);text-align:center}
+.copy h1{font-size:min(12vw,8vh);margin:.24em 0 .36em}
+.copy h1 br{display:none}.copy i{margin-left:.22em}
+.roles{justify-content:center;gap:9px}
+#evening .roles button{font-size:16px;padding-right:12px}
+.roles span{width:39px}
+#radio{padding:8px 13px}
+}
+@media(max-height:460px){.copy h1{font-size:min(7vw,12vh);margin:.18em 0 .27em}.copy p{margin-bottom:7px}.roles span{width:35px}#radio{padding:6px 11px}}
+.host{display:flex;align-items:center;gap:10px;font:18px Georgia;color:#ffdea6}
+.host:before{content:'';background:#ffdfaa url(team.webp) 9% 0% / 700% auto;width:42px;height:42px;border-radius:50%}
+.strip{align-items:center}
+@media(max-width:640px){.host{font-size:14px;text-align:center;max-width:100px}.host:before{display:none}#quiz button{font-size:12px;padding:8px}.strip{padding:6px 1%;gap:3px}}
